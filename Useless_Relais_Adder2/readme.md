@@ -11,7 +11,10 @@ yC übernimmt die Ansteuerung der beiden Daten Bytes, serieller Eingang der Bits
 10.12.2025  Probleme mit Wayland und Kicad, keine Lösung in Sicht, werde keinen anderen Displayserver verwenden. Überlegungen zu nötigen Anzahl der Pins und zum Microcontroler, es soll kein PiPico werden. Am besten auch kein Modul.<br/>
 12.12.2025  Unter X11 keine Probleme mit KIcad, naja, etwas langsam ales nach letztem Update. Arbeiten an den Schieberegistern<br/>
 04.02.2026  Die letzten Wochen immer mal wieder reingesehen, Arbeiten an Platine nähert sich dem Abschluss.<br/>
-15.03.2026  Wird langsam zeit die Platine zu beauftragen, keine wirklichen Änderungen mehr die letzten Wochen.
+15.03.2026  Wird langsam zeit die Platine zu beauftragen, keine wirklichen Änderungen mehr die letzten Wochen.<br/>
+31.05.2026  Erstes zusammenlöten, noch einige Werte angepasst aber abgebrochen, negierende Stufe der Relaisansteuerung funktioniert nicht wie gewünscht. <br/>
+06.06.2026  Neue Platinenversion erstellt, Problem mit der Carry Bit eingang so nicht stabil zu lösen. NAND Gatter ergänzt. Programmierung begonnen. 
+24.12.2026  Erster Programmierversuch (nennt man das dann so) mit DeepSeek V4.1. Nach 10 Minuten hat die KI aus dem Schaltbild und meinem Teststand der Software einen Code erzeugt, der besser war als alles was ich so          hinbekommen hätte. Beeindruckend.  
 
 Hintergrund:
 

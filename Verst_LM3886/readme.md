@@ -9,4 +9,5 @@ Leistung, ich habe einen 16v Traffo und der Kühlkörper ist vorhanden, das muss
 
 04.01.2026  Erster Entwurf Schaltplan und Platine. 
 07.02.2026  Erster Platinenentwurf fertiggestellt.
+26.11.2026  Erster kopmpletter aufbau, ein Fehler hat sich eingeschlichen, falsche GND Verbindung. In V1.1 berichtigt.
 <br/>
